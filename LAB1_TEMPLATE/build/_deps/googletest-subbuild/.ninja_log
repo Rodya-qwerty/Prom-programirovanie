@@ -1,0 +1,21 @@
+# ninja log v7
+3	116	7990753560076186	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	43591ffa235570b
+3	116	7990753560076186	C:/Users/Mi/Desktop/code/LAB1_TEMPLATE/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	43591ffa235570b
+119	2723	7990753586144447	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	79e108864424406b
+119	2723	7990753586144447	C:/Users/Mi/Desktop/code/LAB1_TEMPLATE/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	79e108864424406b
+2751	2861	7990753587524385	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	d887703d5f235b3e
+2751	2861	7990753587524385	C:/Users/Mi/Desktop/code/LAB1_TEMPLATE/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	d887703d5f235b3e
+2861	2960	7990753588517571	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	4462b29f12b4f9d4
+2861	2960	7990753588517571	C:/Users/Mi/Desktop/code/LAB1_TEMPLATE/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	4462b29f12b4f9d4
+2961	3062	7990753589517327	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	2e74a62891ef3e21
+2961	3062	7990753589517327	C:/Users/Mi/Desktop/code/LAB1_TEMPLATE/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	2e74a62891ef3e21
+3062	3177	7990753590676246	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	b942d65a4f24cf20
+3062	3177	7990753590676246	C:/Users/Mi/Desktop/code/LAB1_TEMPLATE/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	b942d65a4f24cf20
+3177	3330	7990753592208563	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	14f7ed02c4ff52db
+3177	3330	7990753592208563	C:/Users/Mi/Desktop/code/LAB1_TEMPLATE/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	14f7ed02c4ff52db
+3330	3445	7990753593357955	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	c9a56625cde8be1f
+3330	3445	7990753593357955	C:/Users/Mi/Desktop/code/LAB1_TEMPLATE/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	c9a56625cde8be1f
+3445	3602	7990753594932208	CMakeFiles/googletest-populate-complete	c0386d1618875e4d
+3445	3602	7990753594932208	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	c0386d1618875e4d
+3445	3602	7990753594932208	C:/Users/Mi/Desktop/code/LAB1_TEMPLATE/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate-complete	c0386d1618875e4d
+3445	3602	7990753594932208	C:/Users/Mi/Desktop/code/LAB1_TEMPLATE/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	c0386d1618875e4d

@@ -1,0 +1,23 @@
+# ninja log v7
+54	617	7990753618688810	app/CMakeFiles/text_analyzer.dir/main.cpp.obj	c2bd01fbc83b4717
+10	622	7990753618254774	modules/data_processor/CMakeFiles/data_processor.dir/src/data_processor.cpp.obj	fec7ecf06cc3723b
+33	681	7990753618480928	modules/user_interface/CMakeFiles/user_interface.dir/src/ui.cpp.obj	2260a497f3473a2
+20	695	7990753618344855	modules/logger/CMakeFiles/logger.dir/src/logger.cpp.obj	7de75ef2cfc7d17e
+622	842	7990753624365491	modules/data_processor/libdata_processor.a	6a35bedfbcd117a1
+696	874	7990753625103775	modules/logger/liblogger.a	2efb1a35f8935ddb
+874	1074	7990753626886551	modules/user_interface/libuser_interface.a	52239be0984783c3
+1076	1267	7990753628901787	app/text_analyzer.exe	7fa7a0beba475efc
+47	1535	7990753618622673	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	b898d23101c0c20e
+61	1639	7990753618756976	tests/CMakeFiles/run_tests.dir/test_processor.cpp.obj	49b30294df0689a7
+68	1814	7990753618826985	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj	b4456d7d3d675a8
+40	2952	7990753618547965	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj	403a6d8d74ee178d
+26	7000	7990753618406041	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	c06145d9d4e1efb1
+7006	7445	7990753688216534	lib/libgtest.a	2dcec27ea8478b8d
+7457	7664	7990753692727974	lib/libgtest_main.a	7acfdd8e9515dae0
+7445	7685	7990753692598880	lib/libgmock.a	5b35e7b29991e6d5
+7686	7861	7990753695029271	lib/libgmock_main.a	ae719fb906c32461
+7666	8058	7990753694809249	tests/run_tests.exe	c0bd71af9238a23c
+63	1242	7990757766159817	tests/CMakeFiles/run_tests.dir/test_processor.cpp.obj	49b30294df0689a7
+1243	1599	7990757777903122	tests/run_tests.exe	c0bd71af9238a23c
+58	1198	7990758732412095	tests/CMakeFiles/run_tests.dir/test_processor.cpp.obj	49b30294df0689a7
+1199	1545	7990758743851282	tests/run_tests.exe	c0bd71af9238a23c
